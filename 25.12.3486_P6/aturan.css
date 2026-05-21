@@ -1,0 +1,107 @@
+/* --- Global Styles --- */
+body {
+    background-color: #2c3e50; 
+    background-image: linear-gradient(135deg, #2c3e50 0%, #1a252f 100%); 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; 
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    color: #ecf0f1; 
+}
+
+/* --- Container Box Utama --- */
+.main-wrapper {
+    background-color: rgba(255, 255, 255, 0.03); 
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.4); 
+    border: 1px solid rgba(255,255,255,0.1); 
+    max-width: 900px;
+    width: 100%;
+}
+
+/* --- Elemen Judul H1 --- */
+h1 {
+    font-size: 3em;
+    font-weight: 700;
+    color: #e74c3c; 
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
+}
+
+/* --- Elemen Catatan/Note (Id="note") --- */
+#note {
+    font-size: 1.1em;
+    font-style: italic;
+    color: #95a5a6; 
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+/* --- Styling Paragraf <p> secara umum --- */
+p {
+    line-height: 1.8;
+    margin: 0 0 15px 0;
+}
+
+/* --- Styling Bagian 1 (Id="bagian1") --- */
+#bagian1 {
+    background-color: #34495e; 
+    padding: 25px;
+    border-radius: 12px;
+    border-left: 5px solid #3498db; 
+    margin-bottom: 25px;
+}
+
+#bagian1 p {
+    font-family: 'Georgia', serif; 
+    font-size: 1.2em;
+    color: #ecf0f1;
+}
+
+/* --- Styling Bagian 2 (Id="bagian2") --- */
+#bagian2 {
+    text-align: right; 
+    padding: 25px;
+}
+
+#bagian2 p {
+    font-family: 'Verdana', sans-serif;
+    color: #f1c40f; 
+    font-size: 1.15em;
+}
+
+/* --- Styling Elemen DIV tanpa Id/Class khusus --- */
+div:not([id]):not([class]) {
+    margin-top: 50px;
+    padding-top: 30px;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    text-align: center;
+}
+
+div:not([id]):not([class]) p {
+    color: #95a5a6;
+    font-size: 0.9em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+/* --- Styling Elemen SPAN --- */
+span {
+    display: block; 
+    margin-top: 30px;
+    font-weight: 600;
+    text-align: center;
+    border-top: 2px dashed #e74c3c;
+    padding-top: 15px;
+  
+    color: #e74c3c !important; 
+    font-family: 'Segoe UI', sans-serif !important;
+    font-size: 1.1em !important;
+}

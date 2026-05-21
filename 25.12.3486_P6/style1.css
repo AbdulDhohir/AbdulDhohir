@@ -1,0 +1,56 @@
+body {
+    background-image: url(Pemandangan.jpeg);
+    background-repeat: repeat;
+    background-position: left top;
+    background-attachment: fixed;
+    font-family: Georgia, "Times New Roman", Times, serif;
+}
+
+h1 {
+    background-color: red;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+h2 {
+    margin-left: 20px;
+    color: goldenrod;
+    font-size: 34px;
+}
+
+li {
+    margin-left: 50px;
+    color: black;
+    font-size: 24px;
+    line-height: 1.5;
+}
+/* Style untuk Box Utama */
+.main-box {
+    background-color: rgba(255, 255, 255, 0.9); 
+    max-width: 800px;
+    margin: 50px auto; /* Membuat box ke tengah */
+    padding: 30px;
+    border: 2px solid goldenrod;
+    border-radius: 15px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Style untuk Nama dan NIM di bagian bawah */
+.footer-identitas {
+    margin-top: 20px;
+    font-family: Arial, sans-serif;
+    color: #333;
+    font-size: 18px;
+}
+
+.footer-identitas p {
+    margin: 5px 0;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #ccc;
+    margin-top: 30px;
+}

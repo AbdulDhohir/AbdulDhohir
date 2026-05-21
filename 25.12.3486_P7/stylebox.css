@@ -1,0 +1,136 @@
+/* --- Pengaturan Variabel Desain --- */
+:root {
+    --bg-color: #f0eef5;
+    --card-bg: #ffffff;
+    --accent-color: #56b2c2; 
+    --text-main: #000000;
+    --text-muted: #333333;
+    --hard-shadow: 8px 8px 0px 0px #000000; 
+}
+
+/* --- Reset Dasar --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-color);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 40px 20px;
+}
+
+/* --- Kotak Utama (The Box) --- */
+.box-container {
+    background-color: var(--card-bg);
+    max-width: 750px;
+    width: 100%;
+    padding: 50px;
+    border-radius: 25px;
+    border: 3px solid var(--accent-color);
+    box-shadow: var(--hard-shadow);
+    transition: all 0.2s ease;
+}
+
+/* Efek interaksi saat kotak disentuh/hover */
+.box-container:hover {
+    transform: translate(-3px, -3px);
+    box-shadow: 11px 11px 0px 0px #000000;
+}
+
+/* --- Bagian Identitas Mahasiswa --- */
+.identity-section {
+    margin-bottom: 35px;
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    border-bottom: 2px dashed #e0e0e0;
+    padding-bottom: 15px;
+}
+
+.identity-section p {
+    margin-bottom: 5px;
+}
+
+/* --- Tipografi Judul --- */
+h1 {
+    font-weight: 800;
+    font-size: 2.2rem;
+    color: var(--text-main);
+    text-align: center;
+    margin-bottom: 30px;
+    letter-spacing: -0.8px;
+}
+
+/* --- Area Banner --- */
+.banner-container {
+    margin: 20px 0 40px 0;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 3px solid #000;
+    box-shadow: 4px 4px 0px #000;
+}
+
+.banner-container img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* --- Pengaturan Teks Konten --- */
+.content-text {
+    text-align: justify;
+    line-height: 1.8;
+    color: var(--text-muted);
+    font-size: 1.1rem;
+}
+
+.content-text p {
+    margin-bottom: 20px;
+}
+
+/* Gaya untuk kata kunci yang ingin ditonjolkan */
+.highlight {
+    font-weight: 600;
+    color: var(--text-main);
+    border-bottom: 3px solid var(--accent-color);
+    padding: 0 2px;
+}
+
+/* --- Footer & Tag Status --- */
+.footer-info {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+.status-tag {
+    background-color: #000;
+    color: #fff;
+    padding: 12px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* --- Responsif untuk Mobile --- */
+@media (max-width: 600px) {
+    .box-container {
+        padding: 30px 20px;
+        border-radius: 20px;
+    }
+    
+    h1 {
+        font-size: 1.6rem;
+    }
+    
+    .content-text {
+        font-size: 1rem;
+    }
+}
