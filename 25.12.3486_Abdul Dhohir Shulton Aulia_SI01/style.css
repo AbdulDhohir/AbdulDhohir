@@ -1,0 +1,84 @@
+/* Import Font Google */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap');
+
+body {
+    background-color: #0f172a; /* Warna latar gelap elegan */
+    color: #cbd5e1;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+/* Kustomisasi Navbar */
+.navbar-custom {
+    background-color: #1e293b;
+    border-bottom: 2px solid #3b82f6;
+}
+
+/* Kustomisasi Header */
+.hero-header {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    padding: 60px 0;
+    border-bottom: 1px solid #334155;
+}
+
+.hero-header h1 {
+    color: #f8fafc;
+    font-weight: 700;
+    letter-spacing: -1px;
+}
+
+/* Kustomisasi Card (Kotak Konten) */
+.custom-card {
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+}
+
+.custom-card:hover {
+    transform: translateY(-5px);
+}
+
+.section-title {
+    color: #3b82f6;
+    font-weight: 600;
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed #334155;
+}
+
+/* Kustomisasi Tabel */
+.table-custom {
+    color: #cbd5e1;
+}
+.table-custom thead th {
+    background-color: #3b82f6;
+    color: #ffffff;
+    border: none;
+}
+.table-custom td {
+    border-color: #334155;
+}
+
+/* Footer */
+footer {
+    background-color: #0b1120;
+    color: #64748b;
+    border-top: 1px solid #1e293b;
+}
+
+/* Input Form Focus */
+.form-control:focus, .form-select:focus {
+    background-color: #0f172a;
+    color: #fff;
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 0.25rem rgba(59, 130, 246, 0.25);
+}
+.form-control, .form-select {
+    background-color: #1e293b;
+    border-color: #334155;
+    color: #cbd5e1;
+}
