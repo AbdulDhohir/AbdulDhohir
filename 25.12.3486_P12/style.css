@@ -1,0 +1,54 @@
+:root {
+            --bs-font-family-sans-serif: 'Plus Jakarta Sans', sans-serif;
+            --bs-body-font-family: var(--bs-font-family-sans-serif);
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+        }
+
+        .fw-black {
+            font-weight: 800;
+        }
+
+        /* Hero Carousel Custom Styles */
+        #heroCarousel .carousel-item {
+            height: 100vh;
+            min-height: 500px;
+            background-size: cover;
+            background-position: center;
+            position: relative;
+        }
+
+        /* Slide 1 - Biru Gelap ke Ungu Kebiruan */
+        .slide-1 {
+            background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
+        }
+
+        /* Slide 2 - Ungu Gelap */
+        .slide-2 {
+            background: linear-gradient(135deg, #2e1065 0%, #5b21b6 100%);
+        }
+
+        /* Slide 3 - Hijau Toska Gelap */
+        .slide-3 {
+            background: linear-gradient(135deg, #064e3b 0%, #0f766e 100%);
+        }
+
+        /*Slide 4 - Gradient Merah ke Oranye */
+        .slide-4 {
+            background: linear-gradient(135deg, #991b1b 0%, #ea580c 100%);
+        }
+
+        #heroCarousel .slide-content {
+            position: relative;
+            z-index: 2;
+        }
+
+        .text-white-75 {
+            color: rgba(255, 255, 255, 0.75);
+        }
+
+        #tentang, #shadow-comparison, #daftar {
+            scroll-margin-top: 70px;
+        }

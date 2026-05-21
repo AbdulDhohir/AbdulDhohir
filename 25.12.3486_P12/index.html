@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechHub - Platform Kursus Online</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-code-slash me-2 text-warning"></i>WebDev Workshop
+            </a>
+            <button class="navbar-toggler border-0" type="button" data-bs-toggle="collapse" data-bs-target="#navCollapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navCollapse">
+                <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+                    <li class="nav-item">
+                        <a class="nav-link px-3" href="#tentang">Tentang</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link px-3" href="#shadow-comparison">Shadows</a>
+                    </li>
+                    
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle px-3" href="#" data-bs-toggle="dropdown">Info</a>
+                        <ul class="dropdown-menu dropdown-menu-end shadow border-0" style="min-width: 240px;">
+                            <li><h6 class="dropdown-header">ACARA</h6></li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    <i class="bi bi-calendar-event me-2 text-primary"></i>Jadwal Batch
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    <i class="bi bi-mortarboard me-2 text-primary"></i>Silabus Materi
+                                </a>
+                            </li>
+                            <li><hr class="dropdown-divider"></li>
+                            
+                            <li><h6 class="dropdown-header">FASILITAS</h6></li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    <i class="bi bi-award me-2 text-success"></i>E-Sertifikat
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    <i class="bi bi-cloud-arrow-down me-2 text-success"></i>Source Code & Modul
+                                </a>
+                            </li>
+                            <li><hr class="dropdown-divider"></li>
+
+                            <li><h6 class="dropdown-header">BANTUAN</h6></li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    <i class="bi bi-question-circle me-2 text-warning"></i>FAQ
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item" href="#">
+                                    <i class="bi bi-headset me-2 text-warning"></i>Hubungi Panitia
+                                </a>
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item ms-lg-2">
+                        <a class="btn btn-warning btn-sm fw-semibold px-4 text-dark" href="#daftar">
+                            <i class="bi bi-pencil-fill me-1"></i>Daftar
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+            <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+        </div>
+        
+        <div class="carousel-inner">
+            <div class="carousel-item active slide-1">
+                <div class="container slide-content">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-7 py-5">
+                            <span class="badge bg-warning text-dark fs-6 mb-3 px-3">Batch 2025</span>
+                            <h1 class="display-4 fw-black text-white lh-sm mb-3">
+                                Bootstrap 5<br>Mastery Workshop
+                            </h1>
+                            <p class="lead text-white-75 mb-4">
+                                Kuasai framework CSS terpopuler dalam 2 hari intensif.
+                            </p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#daftar" class="btn btn-warning btn-lg px-5 fw-semibold shadow">
+                                    <i class="bi bi-pencil-fill me-2"></i>Daftar Sekarang
+                                </a>
+                                <a href="#tentang" class="btn btn-outline-light btn-lg px-5">Pelajari</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item slide-2">
+                <div class="container slide-content">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-7 py-5">
+                            <span class="badge bg-danger text-white fs-6 mb-3 px-3">Materi Baru</span>
+                            <h1 class="display-4 fw-black text-white lh-sm mb-3">
+                                Responsive Design<br>Made Easy
+                            </h1>
+                            <p class="lead text-white-75 mb-4">
+                                Pelajari teknik grid dan utility kelas Bootstrap untuk segala device.
+                            </p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#daftar" class="btn btn-warning btn-lg px-5 fw-semibold shadow">
+                                    <i class="bi bi-pencil-fill me-2"></i>Daftar Sekarang
+                                </a>
+                                <a href="#tentang" class="btn btn-outline-light btn-lg px-5">Pelajari</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item slide-3">
+                <div class="container slide-content">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-7 py-5">
+                            <span class="badge bg-success text-white fs-6 mb-3 px-3">Sertifikat Resmi</span>
+                            <h1 class="display-4 fw-black text-white lh-sm mb-3">
+                                Real-World Portfolio<br>Projects
+                            </h1>
+                            <p class="lead text-white-75 mb-4">
+                                Bangun project nyata untuk portofolio kesiapan kerja Anda.
+                            </p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#daftar" class="btn btn-warning btn-lg px-5 fw-semibold shadow">
+                                    <i class="bi bi-pencil-fill me-2"></i>Daftar Sekarang
+                                </a>
+                                <a href="#tentang" class="btn btn-outline-light btn-lg px-5">Pelajari</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-item slide-4">
+                <div class="container slide-content">
+                    <div class="row align-items-center min-vh-100">
+                        <div class="col-lg-7 py-5">
+                            <span class="badge bg-light text-danger fs-6 mb-3 px-3 fw-bold">
+                                <i class="bi bi-lightning-fill me-1"></i>Early Bird
+                            </span>
+                            <h1 class="display-4 fw-black text-white lh-sm mb-3">
+                                Investasi Spesial<br>Hanya Rp 150.000!
+                            </h1>
+                            <p class="lead text-white-75 mb-4">
+                                Dapatkan potongan harga khusus pendaftar awal. Kuota sangat terbatas hanya untuk 50 peserta pertama.
+                            </p>
+                            <div class="d-flex flex-wrap gap-3">
+                                <a href="#daftar" class="btn btn-warning btn-lg px-5 fw-semibold shadow">
+                                    <i class="bi bi-pencil-fill me-2"></i>Ambil Promo
+                                </a>
+                                <a href="#tentang" class="btn btn-outline-light btn-lg px-5">Pelajari</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+            <span class="carousel-control-prev-icon"></span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+            <span class="carousel-control-next-icon"></span>
+        </button>
+    </div>
+
+    <section id="tentang" class="py-5 bg-white">
+    <div class="container position-relative" style="z-index: ; margin-top: -50px;">
+        
+        <div class="row bg-primary text-white text-center py-4 rounded-3 g-3 mb-5 shadow-sm">
+            <div class="col-6 col-md-3">
+                <h2 class="fw-black mb-0">500+</h2>
+                <small class="text-uppercase fw-semibold tracking-wider text-white-75" style="font-size: 0.75rem;">Alumni</small>
+            </div>
+            <div class="col-6 col-md-3">
+                <h2 class="fw-black mb-0">2</h2>
+                <small class="text-uppercase fw-semibold tracking-wider text-white-75" style="font-size: 0.75rem;">Hari Intensif</small>
+            </div>
+            <div class="col-6 col-md-3">
+                <h2 class="fw-black mb-0">10+</h2>
+                <small class="text-uppercase fw-semibold tracking-wider text-white-75" style="font-size: 0.75rem;">Mentor</small>
+            </div>
+            <div class="col-6 col-md-3">
+                <h2 class="fw-black mb-0">3</h2>
+                <small class="text-uppercase fw-semibold tracking-wider text-white-75" style="font-size: 0.75rem;">Project</small>
+            </div>
+        </div>
+
+        <div class="text-center mb-5">
+            <span class="badge bg-primary-subtle text-primary rounded-pill px-3 py-2 mb-2" style="font-size: 0.75rem; fw-bold;">Tentang Workshop</span>
+            <h2 class="fw-bold text-dark fs-1 mb-3">Kenapa Workshop Ini?</h2>
+            <p class="text-muted mx-auto" style="max-width: 600px;">
+                Dirancang untuk mahasiswa dan fresh graduate yang ingin menguasai Bootstrap 5 secara mendalam.
+            </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm p-4 text-center rounded-4">
+                    <div class="card-body">
+                        <div class="bg-warning-subtle text-warning d-inline-flex p-3 rounded-circle mb-4">
+                            <i class="bi bi-lightning-charge-fill fs-3"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Intensif & Efisien</h5>
+                        <p class="text-muted small mb-0">Materi padat dalam 2 hari, langsung bisa diaplikasikan dalam project nyata di industri.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm p-4 text-center rounded-4">
+                    <div class="card-body">
+                        <div class="bg-primary-subtle text-primary d-inline-flex p-3 rounded-circle mb-4">
+                            <i class="bi bi-people-fill fs-3"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Mentor Berpengalaman</h5>
+                        <p class="text-muted small mb-0">Belajar langsung dari praktisi industri dengan pengalaman lebih dari 10 tahun membangun produk digital.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="card h-100 border-0 shadow-sm p-4 text-center rounded-4">
+                    <div class="card-body">
+                        <div class="bg-success-subtle text-success d-inline-flex p-3 rounded-circle mb-4">
+                            <i class="bi bi-award-fill fs-3"></i>
+                        </div>
+                        <h5 class="fw-bold mb-3">Sertifikat Resmi</h5>
+                        <p class="text-muted small mb-0">Dapatkan sertifikat kelulusan yang diakui industri untuk memperkuat portofolio dan CV kamu.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+
+<section id="kurikulum" class="py-5 bg-light border-top">
+    <div class="container py-4">
+        
+        <div class="text-center mb-5">
+            <span class="badge bg-success-subtle text-success rounded-pill px-3 py-2 mb-2" style="font-size: 0.75rem; fw-bold;">Kurikulum</span>
+            <h2 class="fw-bold text-dark fs-1 mb-3">Materi Workshop</h2>
+            <p class="text-muted">6 modul penuh praktik yang akan kamu kuasai</p>
+        </div>
+
+        <div class="row g-4">
+            <div class="col-md-6">
+                <div class="card border-0 shadow-sm p-3 rounded-3">
+                    <div class="card-body d-flex align-items-start">
+                        <span class="badge bg-primary rounded-circle p-2 me-3 d-flex align-items-center justify-content-center fw-bold" style="width: 32px; height: 32px; font-size: 0.9rem;">1</span>
+                        <div>
+                            <h6 class="fw-bold text-dark mb-1">Bootstrap Grid & Flexbox</h6>
+                            <p class="text-muted small mb-0">Container, row, col breakpoints, flexbox utilities, gap, align, justify</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card border-0 shadow-sm p-3 rounded-3">
+                    <div class="card-body d-flex align-items-start">
+                        <span class="badge bg-primary rounded-circle p-2 me-3 d-flex align-items-center justify-content-center fw-bold" style="width: 32px; height: 32px; font-size: 0.9rem;">2</span>
+                        <div>
+                            <h6 class="fw-bold text-dark mb-1">Spacing, Typography & Shadow</h6>
+                            <p class="text-muted small mb-0">m-, p-, fw-, fs-, text-*, lh-, shadow-sm/md/lg utilities</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card border-0 shadow-sm p-3 rounded-3">
+                    <div class="card-body d-flex align-items-start">
+                        <span class="badge bg-warning text-dark rounded-circle p-2 me-3 d-flex align-items-center justify-content-center fw-bold" style="width: 32px; height: 32px; font-size: 0.9rem;">3</span>
+                        <div>
+                            <h6 class="fw-bold text-dark mb-1">Kustomisasi Form Bootstrap</h6>
+                            <p class="text-muted small mb-0">Input, Select, Textarea, Floating Labels, Input Group, Validation</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card border-0 shadow-sm p-3 rounded-3">
+                    <div class="card-body d-flex align-items-start">
+                        <span class="badge bg-warning text-dark rounded-circle p-2 me-3 d-flex align-items-center justify-content-center fw-bold" style="width: 32px; height: 32px; font-size: 0.9rem;">4</span>
+                        <div>
+                            <h6 class="fw-bold text-dark mb-1">Navbar & Dropdown</h6>
+                            <p class="text-muted small mb-0">Responsive navbar, collapse, dropdown menus, nav active states</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card border-0 shadow-sm p-3 rounded-3">
+                    <div class="card-body d-flex align-items-start">
+                        <span class="badge bg-success rounded-circle p-2 me-3 d-flex align-items-center justify-content-center fw-bold" style="width: 32px; height: 32px; font-size: 0.9rem;">5</span>
+                        <div>
+                            <h6 class="fw-bold text-dark mb-1">Modal & Alert</h6>
+                            <p class="text-muted small mb-0">Modal dialogs, scrollable, backdrop, dismiss, alert component</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-md-6">
+                <div class="card border-0 shadow-sm p-3 rounded-3">
+                    <div class="card-body d-flex align-items-start">
+                        <span class="badge bg-success rounded-circle p-2 me-3 d-flex align-items-center justify-content-center fw-bold" style="width: 32px; height: 32px; font-size: 0.9rem;">6</span>
+                        <div>
+                            <h6 class="fw-bold text-dark mb-1">Carousel & Final Project</h6>
+                            <p class="text-muted small mb-0">Carousel slide/fade, indicators, controls, bangun 3 project nyata</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</section>
+    <section id="daftar" class="py-5 bg-light">
+        <div class="container py-4">
+            <div class="row justify-content-center">
+                <div class="col-lg-7">
+                    <div class="card border-0 shadow-lg rounded-4 overflow-hidden">
+                        
+                        <div class="card-header bg-primary text-white py-4 px-5 text-center">
+                            <span class="badge bg-warning text-dark px-3 mb-2">Pendaftaran Peserta</span>
+                            <h2 class="fw-bold mb-1 fs-4">Daftar Workshop</h2>
+                        </div>
+
+                        <div class="card-body p-5">
+                            <div class="alert alert-info alert-dismissible fade show mb-4">
+                                <i class="bi bi-info-circle-fill me-2"></i>
+                                <strong>Info:</strong> Pendaftaran ditutup 2 hari sebelum pelaksanaan.
+                                <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+                            </div>
+
+                            <form id="regForm" class="needs-validation" novalidate>
+                                
+                                <div class="row g-3 mb-3">
+                                    <div class="col-md-7">
+                                        <div class="form-floating">
+                                            <input type="text" class="form-control" id="nama" placeholder="Nama" required minlength="3">
+                                            <label for="nama">Nama Lengkap</label>
+                                            <div class="invalid-feedback">Nama minimal 3 karakter.</div>
+                                        </div>
+                                    </div>
+                                    <div class="col-md-5">
+                                        <div class="form-floating">
+                                            <input type="text" class="form-control" id="nim" placeholder="NIM" required>
+                                            <label for="nim">NIM</label>
+                                            <div class="invalid-feedback">Masukkan NIM Anda.</div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-floating mb-3">
+                                    <input type="email" class="form-control" id="email" placeholder="name@students.amikom.ac.id" required>
+                                    <label for="email">Email Mahasiswa</label>
+                                    <div class="invalid-feedback" id="emailFeedback">Masukkan email Anda.</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold small text-muted text-uppercase">Nomor WhatsApp</label>
+                                    <div class="input-group">
+                                        <span class="input-group-text bg-success text-white border-0">
+                                            <i class="bi bi-whatsapp me-1"></i> +62
+                                        </span>
+                                        <input type="tel" class="form-control" id="hp" placeholder="812xxxxxxxx" required pattern="[0-9]{9,13}">
+                                        <div class="invalid-feedback">Masukkan nomor WhatsApp yang valid (9-13 digit angka).</div>
+                                    </div>
+                                </div>
+
+                                <div class="form-floating mb-3">
+                                    <select class="form-select" id="batch" required>
+                                        <option value="" selected disabled>Pilih Batch...</option>
+                                        <option value="b1">Batch 1 🗓️ 10-11 Mei 2025 (Online)</option>
+                                        <option value="b2">Batch 2 🗓️ 17-18 Mei 2025 (Offline)</option>
+                                    </select>
+                                    <label for="batch">Pilih Batch Workshop</label>
+                                    <div class="invalid-feedback">Silakan pilih salah satu batch.</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label class="form-label fw-semibold small text-muted text-uppercase">Level Saat Ini</label>
+                                    <div class="d-flex gap-3">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="level" id="lv1" value="pemula" required>
+                                            <label class="form-check-label" for="lv1" >
+                                                <i class="bi bi-bar-chart text-warning"></i>Pemula</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="level" id="lv2" value="menengah">
+                                            <label class="form-check-label" for="lv2">
+                                                <i class="bi bi-bar-chart-fill text-primary me-1"></i>Menengah
+                                            </label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="level" id="lv3" value="mahir">
+                                            <label class="form-check-label" for="lv3">
+                                                <i class="bi bi-bar-chart-steps text-success me-1"></i>Mahir
+                                            </label>
+                                        </div>
+                                    </div>
+                                    <label class="form-label fw-semibold small text-muted text-uppercase">TOPIK YANG INGIN DI PELAJARI</label>
+                                    <div class="d-flex gap-3">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="level" id="lv1" value="Bootstrap Grid" required>
+                                            <label class="form-check-label" for="lv1" ></i>Bootstrap Grid</label>
+                                        </div>
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="radio" name="level" id="lv2" value="Form & Komponen" required>
+                                            <label class="form-check-label" for="lv2"></i>Form & Komponen</label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="form-floating mb-4">
+                                    <textarea class="form-control" id="motivasi" placeholder="Motivasi" style="height: 110px" required minlength="20"></textarea>
+                                    <label for="motivasi">Motivasi Ikut Workshop</label>
+                                    <div class="invalid-feedback">Berikan motivasi Anda (Minimal 20 karakter).</div>
+                                </div>
+
+                                <div class="form-check form-switch mb-4">
+                                    <input class="form-check-input" type="checkbox" role="switch" id="agreeSwitch" required>
+                                    <label class="form-check-label" for="agreeSwitch">
+                                        Saya setuju dengan <a href="#" data-bs-toggle="modal" data-bs-target="#syaratModal">Syarat & Ketentuan</a>
+                                    </label>
+                                    <div class="invalid-feedback">Anda harus menyetujui Syarat & Ketentuan.</div>
+                                </div>
+
+                                <div class="d-grid">
+                                    <button type="submit" class="btn btn-primary btn-lg fw-semibold py-3">
+                                        <i class="bi bi-send-fill me-2"></i>Kirim Pendaftaran
+                                    </button>
+                                </div>
+
+                            </form>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="modal fade" id="syaratModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-scrollable">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title">Syarat & Ketentuan</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <h6>1. Persyaratan Peserta</h6>
+                    <p class="text-muted small">Terbuka untuk semua kalangan yang memiliki pemahaman dasar HTML dan CSS.</p>
+                    
+                    <h6>2. Pembayaran & Pembatalan</h6>
+                    <p class="text-muted small">Biaya pendaftaran tidak dapat dikembalikan (Non-refundable). Pembayaran wajib diselesaikan maksimal 3 hari setelah mendapatkan konfirmasi.</p>
+                    
+                    <h6>3. Hak Kekayaan Intelektual</h6>
+                    <p class="text-muted small">Semua materi dan modul hanya boleh digunakan untuk kepentingan belajar pribadi.</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-outline-secondary" data-bs-dismiss="modal">Tutup</button>
+                    <button type="button" class="btn btn-primary" data-bs-dismiss="modal" onclick="document.getElementById('agreeSwitch').checked = true">Saya Setuju</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="confirmModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-warning text-dark border-0">
+                    <h5 class="modal-title fw-bold"><i class="bi bi-exclamation-triangle-fill me-2"></i>Konfirmasi Kirim</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body py-4">
+                    Apakah Anda yakin data pendaftaran yang dimasukkan sudah benar dan siap dikirim?
+                </div>
+                <div class="modal-footer border-0">
+                    <button type="button" class="btn btn-outline-secondary px-4" data-bs-dismiss="modal">Batal</button>
+                    <button type="button" class="btn btn-primary px-4" id="btnConfirmYes">Ya, Kirim</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="modal fade" id="successModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-body text-center p-5">
+                    <i class="bi bi-check-circle-fill text-success" style="font-size: 4rem;"></i>
+                    <h4 class="fw-bold mt-3 mb-2">Pendaftaran Berhasil!</h4>
+                    <p class="text-muted">Tim kami akan segera menghubungi kamu via email dan WhatsApp untuk langkah verifikasi selanjutnya.</p>
+                </div>
+                <div class="modal-footer border-0 justify-content-center pb-4">
+                    <button type="button" class="btn btn-success btn-lg px-5" data-bs-dismiss="modal">OK, Mengerti!</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+    (function () {
+        'use strict';
+        
+        const form = document.getElementById('regForm');
+        const emailInput = document.getElementById('email');
+        const emailFeedback = document.getElementById('emailFeedback');
+        
+        // Inisialisasi Instance Modal Bootstrap 5 via JavaScript API
+        const confirmModal = new bootstrap.Modal(document.getElementById('confirmModal'));
+        const successModal = new bootstrap.Modal(document.getElementById('successModal'));
+
+        form.addEventListener('submit', function (event) {
+            event.preventDefault();
+            event.stopPropagation();
+            
+            // Custom Validasi Email Domain Ekstensi @students.amikom.ac.id
+            const emailValue = emailInput.value.trim();
+
+            if (emailValue === "") {
+                emailFeedback.textContent = "Email wajib diisi.";
+                emailInput.setCustomValidity("Invalid");
+            } else if (!emailValue.endsWith('@students.amikom.ac.id')) {
+                emailFeedback.textContent = "Hanya email domain @students.amikom.ac.id yang diterima.";
+                emailInput.setCustomValidity("Invalid"); 
+            } else {
+                emailInput.setCustomValidity(""); 
+            }
+            
+            if (!form.checkValidity()) {
+                form.classList.add('was-validated');
+            } else {
+                confirmModal.show();
+            }
+        }, false);
+
+        // Eksekusi tombol persetujuan 'Ya, Kirim' di dalam modal konfirmasi
+        document.getElementById('btnConfirmYes').addEventListener('click', function() {
+            confirmModal.hide(); 
+            successModal.show(); 
+            
+            form.reset(); 
+            form.classList.remove('was-validated');
+        });
+        
+        emailInput.addEventListener('input', function() {
+            if (emailInput.value.trim().endsWith('@students.amikom.ac.id')) {
+                emailInput.setCustomValidity("");
+            }
+        });
+    })();
+    </script>
+</body>
+</html>
