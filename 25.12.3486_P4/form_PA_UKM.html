@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendaftaran UKM</title>
+</head>
+<body>
+
+    <div style="text-align: center; width: 400px; margin: auto; border: 1px solid black; padding: 20px; font-family: Arial, sans-serif;">
+        <h4>FORMULIR PENDAFTARAN<br>ANGGOTA UKM UNIVERSITAS AMIKOM YOGYAKARTA</h4>
+        <hr>
+        
+        <form action="#" method="POST" style="text-align: left;">
+            <p>
+                <label>Nama</label><br>
+                <input type="text" name="nama" placeholder="nama anda ..." style="width: 100%;">
+            </p>
+
+            <p>
+                <label>NIM</label><br>
+                <input type="text" name="nim" placeholder="NIM anda ..." style="width: 100%;">
+            </p>
+
+            <p>
+                <label>Prodi</label><br>
+                <select name="prodi" size="5" style="width: 100%;">
+                    <option value="" disabled selected>-Pilih Prodi-</option>
+                    <option value="Sistem Informasi">Sistem Informasi</option>
+                    <option value="Informatika">Informatika</option>
+                    <option value="Teknik Komputer">Teknik Komputer</option>
+                    <option value="Teknologi Informasi">Teknologi Informasi</option>
+                </select>
+            </p>
+
+            <p>
+                <label>Jenis Kelamin</label><br>
+                <input type="radio" name="jk" value="L"> Laki - Laki <br>
+                <input type="radio" name="jk" value="P"> Perempuan
+            </p>
+
+            <p>
+                <label>Kemampuan Bahasa Inggris (Range 1 - 10)</label><br>
+                <input type="range" name="english_skill" min="1" max="10" style="width: 100%;">
+            </p>
+
+            <p>
+                <label>UKM yang diminati :</label><br>
+                <input type="checkbox" name="ukm[]" value="AMCC"> AMCC <br>
+                <input type="checkbox" name="ukm[]" value="AMO"> AMO <br>
+                <input type="checkbox" name="ukm[]" value="MAYAPALA"> MAYAPALA
+            </p>
+
+            <p>
+                <label>Foto Close Up :</label><br>
+                <input type="file" name="foto">
+            </p>
+
+            <p style="text-align: center;">
+                <input type="submit" value="Submit">
+                <input type="reset" value="Reset">
+            </p>
+        </form>
+    </div>
+
+</body>
+</html>

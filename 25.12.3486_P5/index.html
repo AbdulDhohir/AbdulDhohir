@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio - Abdul Dhohir Shulton Aulia</title>
+    <link rel="stylesheet" href="stylelayout.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Hallo Ini Website Pertamaku</h1>
+      <p>Information Systems Student | Photography Enthusiast | Developer</p>
+    </header>
+
+    <nav>
+      <a href="#">Beranda</a>
+      <a href="#">Proyek</a>
+      <a href="#">Galeri</a>
+      <a href="#" style="float: right">Kontak</a>
+    </nav>
+
+    <main class="row">
+      <aside class="leftcolumn">
+        <div class="card">
+          <h2>Keahlian</h2>
+          <div class="fakeimg-link">
+            <p>• Street Photography</p>
+            <p>• Graphic Design</p>
+            <h2>Instagram</h2>
+            <p>
+              <a href="https://www.instagram.com/abdl_dhohir31/"
+                >@abdl_dhohir31</a
+              >
+            </p>
+          </div>
+        </div>
+        <div class="card">
+          <h3>Pendidikan</h3>
+          <p>S1 Sistem Informasi<br /><b>Universitas AMIKOM Yogyakarta</b></p>
+        </div>
+      </aside>
+
+      <article class="middlecolumn">
+        <div class="card">
+          <h2>TENTANG SAYA</h2>
+          <h5>
+            Mahasiswa Aktif Universitas AMIKOM Yogyakarta - Semester 2 Angkatan
+            2025
+          </h5>
+          <div class="fakeimg-gray" style="height:">
+            <img
+              src="desktop-slider-new.png"
+              alt="Foto Profil"
+              style="width: 100%; height: 100%; object-fit: contain"
+            />
+          </div>
+          <p>
+            Halo . . . Teman-Teman Semua . . . Mau jadi Next Generation di
+            industri kreatif? Intip rahasia sukses Dara Sarasvati dan alumni
+            Amikom lainnya! Kampus dengan fasilitas keren, prestasi dunia, dan
+            ada program beasiswa penuh sampai lulus. Yuk, jadi bagian dari
+            Creative Economy Park Amikom!
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Hasil Karya Fotografi</h3>
+          <div class="row-gallery">
+            <div class="gallery">
+              <img src="DSC00447.jpg" alt="Landscape" />
+              <div class="desc">Teras Malioboro</div>
+            </div>
+            <div class="gallery">
+              <img src="_DSC2003.JPG" alt="Portrait" />
+              <div class="desc">Golden Hour Photography</div>
+            </div>
+            <div class="gallery">
+              <img src="DSC00437.jpg" alt="Street" />
+              <div class="desc">Street Photography</div>
+            </div>
+          </div>
+        </div>
+
+        <section class="box-ungu">
+          Elemen ini menggunakan **Box Model** untuk mendemonstrasikan
+          pengaturan margin, border, dan padding pada layout portofolio.
+        </section>
+
+        <div class="card">
+          <h2 style="text-align: center">Hubungi Saya</h2>
+          <form action="#" method="post">
+            <table class="form-table">
+              <tr>
+                <td>Nama Lengkap</td>
+                <td>
+                  <input type="text" name="nama" class="full-width" required />
+                </td>
+              </tr>
+              <tr>
+                <td>Alamat Asal</td>
+                <td>
+                  <textarea
+                    name="alamat"
+                    rows="2"
+                    class="full-width"
+                  ></textarea>
+                </td>
+              </tr>
+              <tr>
+                <td>WhatsApp</td>
+                <td>
+                  <input
+                    type="text"
+                    name="wa"
+                    placeholder="08..."
+                    style="width: 60%"
+                  />
+                </td>
+              </tr>
+              <tr>
+                <td>Email</td>
+                <td>
+                  <input
+                    type="email"
+                    name="email"
+                    class="full-width"
+                    required
+                  />
+                </td>
+              </tr>
+              <tr>
+                <td>Tujuan Pesan</td>
+                <td>
+                  <input type="radio" name="tujuan" value="Kerja" /> Kerjasama
+                  <input
+                    type="radio"
+                    name="tujuan"
+                    value="Tanya"
+                    style="margin-left: 15px"
+                  />
+                  Tanya Jawab
+                </td>
+              </tr>
+              <tr>
+                <td>Minat Bidang</td>
+                <td>
+                  <input type="checkbox" name="bidang" value="Photo" />
+                  Fotografi
+                  <input
+                    type="checkbox"
+                    name="bidang"
+                    value="Web"
+                    style="margin-left: 10px"
+                  />
+                  Web Dev
+                </td>
+              </tr>
+              <tr>
+                <td>Lampiran Brief</td>
+                <td><input type="file" name="file" /></td>
+              </tr>
+              <tr>
+                <td>Rencana Diskusi</td>
+                <td><input type="datetime-local" name="jadwal" /></td>
+              </tr>
+              <tr>
+                <td>Domisili</td>
+                <td>
+                  <select name="domisili">
+                    <option value="">--Pilih Wilayah--</option>
+                    <option value="Sleman">Sleman</option>
+                    <option value="Bantul">Bantul</option>
+                    <option value="Luar Jogja">Luar Yogyakarta</option>
+                  </select>
+                </td>
+              </tr>
+            </table>
+            <div style="text-align: center; margin-top: 15px">
+              <button type="submit" class="btn">Kirim Pesan</button>
+              <button type="reset" class="btn">Reset</button>
+            </div>
+          </form>
+        </div>
+      </article>
+
+      <aside class="rightcolumn">
+        <div class="card">
+          <h2>Status Akademik</h2>
+          <p><b>Dosen Wali:</b><br />Dr. Afrig Aminuddin</p>
+          <hr />
+          <p><b>Kelas: </b><br />25S1SI01</p>
+        </div>
+        <div class="card">
+          <h3>Aktivitas</h3>
+          <p>Mahasiswa Aktif - Semester 2</p>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      <p>
+        &copy; 2026 <b>Abdul Dhohir Shulton Aulia</b> | NIM: <b>25.12.3486</b>
+      </p>
+      <p>Tugas Praktikum 5 - HTML 5 : Semantic & Layout</p>
+    </footer>
+  </body>
+</html>
